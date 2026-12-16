@@ -1,5 +1,8 @@
 import { Room, type RoomData } from "./Room";
 
+/**
+ * Jenis kamar Executive Suite dengan ruang dan fasilitas premium.
+ */
 export class ExecutiveSuite extends Room {
   constructor() {
     const data: RoomData = {
@@ -13,6 +16,7 @@ export class ExecutiveSuite extends Room {
     super(data);
   }
 
+  // Implementasi fasilitas khusus Executive Suite.
   getAmenities(): string[] {
     return ["Separate lounge", "Lounge access", "Bathtub"];
   }

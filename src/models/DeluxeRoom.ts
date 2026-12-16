@@ -1,5 +1,9 @@
 import { Room, type RoomData } from "./Room";
 
+/**
+ * Jenis kamar Deluxe King dengan fasilitas khusus.
+ * Mewarisi atribut dan perilaku dasar dari Room.
+ */
 export class DeluxeRoom extends Room {
   constructor() {
     const data: RoomData = {
@@ -13,6 +17,7 @@ export class DeluxeRoom extends Room {
     super(data);
   }
 
+  // Implementasi fasilitas khusus kamar Deluxe King.
   getAmenities(): string[] {
     return ["King bed", "Free Wi-Fi", "Rain shower"];
   }

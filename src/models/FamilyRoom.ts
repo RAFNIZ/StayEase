@@ -1,5 +1,8 @@
 import { Room, type RoomData } from "./Room";
 
+/**
+ * Jenis kamar Family Premier untuk kebutuhan keluarga.
+ */
 export class FamilyRoom extends Room {
   constructor() {
     const data: RoomData = {
@@ -13,6 +16,7 @@ export class FamilyRoom extends Room {
     super(data);
   }
 
+  // Implementasi fasilitas khusus Family Premier.
   getAmenities(): string[] {
     return ["Two queen beds", "Garden terrace", "Breakfast"];
   }

@@ -155,8 +155,7 @@ Universitas Negeri Surabaya
 | No. | Nama | NIM |
 |---|---|---|
 | 1 | Rafi' Akhdan Nizar | 25091397122 |
-| 2 | Areta Belva Jacinda Aflihi | 25091397141 |
-| 3 | Ahmad Nur Zakki | 25091397151 |
+| 2 | Ahmad Nur Zakki | 25091397151 |
 
 **Mata Kuliah:** Pemrograman Berorientasi Objek (PBO)  
 **Proyek:** Ujian Akhir Semester

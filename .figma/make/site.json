@@ -1,0 +1,10 @@
+{
+  "description": "Streamlined hotel booking platform enabling guests to search availability, select rooms, complete reservations, and instantly access digital invoices with a refined, luxury-focused interface.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
